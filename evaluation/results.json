@@ -1,0 +1,2547 @@
+{
+  "lexical": {
+    "total": 50,
+    "correct": 44,
+    "answered": 42,
+    "correct_supported": 36,
+    "correct_abstentions": 8,
+    "predictions": [
+      {
+        "id": "MY-001",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-002",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-003",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-004",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-06",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-005",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-006",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-007",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-008",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-009",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-010",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-011",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-08",
+        "predicted_evidence": "JKR/CKUB/23641/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-012",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-08",
+        "predicted_evidence": "JKR/CKUB/23641/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-013",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-12-07",
+        "predicted_evidence": "JKR/CKUB/23641/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-014",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-12-07",
+        "predicted_evidence": "JKR/CKUB/23641/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-015",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-016",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-017",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-018",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-019",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-020",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-021",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-022",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-023",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-024",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-025",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-22",
+        "predicted_evidence": "JKR/T/20/2026#site_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-026",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-22",
+        "predicted_evidence": "JKR/T/20/2026#site_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-027",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-29",
+        "predicted_evidence": "JKR/T/20/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-028",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-29",
+        "predicted_evidence": "JKR/T/20/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-029",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2027-01-27",
+        "predicted_evidence": "JKR/T/20/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-030",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2027-01-27",
+        "predicted_evidence": "JKR/T/20/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-031",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/T/20/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-032",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/T/20/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-033",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-034",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-035",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-036",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-037",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-038",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-039",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-040",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-041",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-042",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-043",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-11-23",
+        "predicted_evidence": "JKR/CKM/24/06/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-044",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-11-23",
+        "predicted_evidence": "JKR/CKM/24/06/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-045",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-046",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-047",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-048",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-049",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-050",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "not_publicly_verified"
+      }
+    ]
+  },
+  "hierarchical": {
+    "total": 50,
+    "correct": 44,
+    "answered": 42,
+    "correct_supported": 36,
+    "correct_abstentions": 8,
+    "predictions": [
+      {
+        "id": "MY-001",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-002",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-003",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-004",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-06",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-005",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-006",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-007",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-008",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-009",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-010",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-011",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-08",
+        "predicted_evidence": "JKR/CKUB/23641/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-012",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-08",
+        "predicted_evidence": "JKR/CKUB/23641/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-013",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-12-07",
+        "predicted_evidence": "JKR/CKUB/23641/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-014",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-12-07",
+        "predicted_evidence": "JKR/CKUB/23641/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-015",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-016",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-017",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-018",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-019",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-020",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-021",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-022",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-023",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-024",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-025",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-22",
+        "predicted_evidence": "JKR/T/20/2026#site_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-026",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-22",
+        "predicted_evidence": "JKR/T/20/2026#site_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-027",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-29",
+        "predicted_evidence": "JKR/T/20/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-028",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-29",
+        "predicted_evidence": "JKR/T/20/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-029",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2027-01-27",
+        "predicted_evidence": "JKR/T/20/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-030",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2027-01-27",
+        "predicted_evidence": "JKR/T/20/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-031",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/T/20/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-032",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/T/20/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-033",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-034",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-035",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-036",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-037",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-038",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-039",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-040",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-041",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-042",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-043",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-11-23",
+        "predicted_evidence": "JKR/CKM/24/06/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-044",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-11-23",
+        "predicted_evidence": "JKR/CKM/24/06/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-045",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-046",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-047",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-048",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-049",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-050",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "not_publicly_verified"
+      }
+    ]
+  },
+  "static": {
+    "total": 50,
+    "correct": 28,
+    "answered": 38,
+    "correct_supported": 16,
+    "correct_abstentions": 12,
+    "predictions": [
+      {
+        "id": "MY-001",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-002",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-003",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-004",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-005",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-006",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-007",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-008",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-009",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-010",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-011",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-012",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-013",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-014",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-015",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-016",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-017",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-018",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-019",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-020",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-021",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-022",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-023",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-024",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-025",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-14",
+        "predicted_evidence": "JKR/T/20/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-026",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-14",
+        "predicted_evidence": "JKR/T/20/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-027",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-14",
+        "predicted_evidence": "JKR/T/20/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-028",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-14",
+        "predicted_evidence": "JKR/T/20/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-029",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-14",
+        "predicted_evidence": "JKR/T/20/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-030",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-14",
+        "predicted_evidence": "JKR/T/20/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-031",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-14",
+        "predicted_evidence": "JKR/T/20/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-032",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-14",
+        "predicted_evidence": "JKR/T/20/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-033",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-034",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-035",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-036",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-037",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-038",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-039",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-040",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-041",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-042",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-043",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-044",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": false,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-045",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-046",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-047",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-048",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-049",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-050",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      }
+    ]
+  },
+  "repaired": {
+    "total": 50,
+    "correct": 50,
+    "answered": 38,
+    "correct_supported": 38,
+    "correct_abstentions": 12,
+    "predictions": [
+      {
+        "id": "MY-001",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-002",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-003",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-06",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-004",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-06",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-005",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-006",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-007",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-008",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-009",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-010",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-011",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-08",
+        "predicted_evidence": "JKR/CKUB/23641/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-012",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-08",
+        "predicted_evidence": "JKR/CKUB/23641/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-013",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-12-07",
+        "predicted_evidence": "JKR/CKUB/23641/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-014",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-12-07",
+        "predicted_evidence": "JKR/CKUB/23641/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-015",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-016",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-017",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-018",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-019",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-020",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-021",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-022",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-023",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-024",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-025",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-22",
+        "predicted_evidence": "JKR/T/20/2026#site_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-026",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-22",
+        "predicted_evidence": "JKR/T/20/2026#site_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-027",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-29",
+        "predicted_evidence": "JKR/T/20/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-028",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-29",
+        "predicted_evidence": "JKR/T/20/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-029",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2027-01-27",
+        "predicted_evidence": "JKR/T/20/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-030",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2027-01-27",
+        "predicted_evidence": "JKR/T/20/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-031",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/T/20/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-032",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/T/20/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-033",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-034",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-035",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-036",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-037",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-038",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-039",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-040",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-041",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-042",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-043",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-11-23",
+        "predicted_evidence": "JKR/CKM/24/06/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-044",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-11-23",
+        "predicted_evidence": "JKR/CKM/24/06/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-045",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-046",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-047",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-048",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-049",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-050",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      }
+    ]
+  },
+  "typed-reference": {
+    "total": 50,
+    "correct": 50,
+    "answered": 38,
+    "correct_supported": 38,
+    "correct_abstentions": 12,
+    "predictions": [
+      {
+        "id": "MY-001",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-002",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-07-22",
+        "predicted_evidence": "JKR/CKUB/23641/2026#notice_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-003",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-06",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-004",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-06",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-005",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-006",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-08-13",
+        "predicted_evidence": "JKR/CKUB/23641/2026#sale_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-007",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-008",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-09-03",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-009",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-010",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/CKUB/23641/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-011",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-08",
+        "predicted_evidence": "JKR/CKUB/23641/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-012",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-08",
+        "predicted_evidence": "JKR/CKUB/23641/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-013",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-12-07",
+        "predicted_evidence": "JKR/CKUB/23641/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-014",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-12-07",
+        "predicted_evidence": "JKR/CKUB/23641/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-015",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-016",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "ECLIPSE INTERNATIONAL SDN. BHD.",
+        "predicted_evidence": "JKR/CKUB/23641/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-017",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-018",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 25727642.00",
+        "predicted_evidence": "JKR/CKUB/23641/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-019",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-020",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-021",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-022",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-023",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-024",
+        "tender": "JKR/CKUB/23641/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "yes",
+        "predicted_evidence": "JKR/CKUB/23641/2026#amendment_flag",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-025",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-22",
+        "predicted_evidence": "JKR/T/20/2026#site_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-026",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-22",
+        "predicted_evidence": "JKR/T/20/2026#site_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-027",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-29",
+        "predicted_evidence": "JKR/T/20/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-028",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-29",
+        "predicted_evidence": "JKR/T/20/2026#sale_open",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-029",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2027-01-27",
+        "predicted_evidence": "JKR/T/20/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-030",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2027-01-27",
+        "predicted_evidence": "JKR/T/20/2026#bid_close",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-031",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/T/20/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-032",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "12:00 MYT",
+        "predicted_evidence": "JKR/T/20/2026#bid_close_time",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-033",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-034",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-035",
+        "tender": "JKR/T/20/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-036",
+        "tender": "JKR/T/20/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-037",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-038",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "NIATGA SDN BHD",
+        "predicted_evidence": "JKR/CKM/24/06/2026#supplier",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-039",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-040",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "RM 1130000.00",
+        "predicted_evidence": "JKR/CKM/24/06/2026#award_price",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-041",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-042",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2026-12-15",
+        "predicted_evidence": "JKR/CKM/24/06/2026#start_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-043",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-11-23",
+        "predicted_evidence": "JKR/CKM/24/06/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-044",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2028-11-23",
+        "predicted_evidence": "JKR/CKM/24/06/2026#finish_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-045",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-046",
+        "tender": "JKR/CKM/24/06/2026",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-047",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-048",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "supported",
+        "predicted_value": "2023-08-09",
+        "predicted_evidence": "JKR-JOHOR/123/2023#addendum_date",
+        "expected_status": "supported"
+      },
+      {
+        "id": "MY-049",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "en",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      },
+      {
+        "id": "MY-050",
+        "tender": "JKR-JOHOR/123/2023",
+        "language": "ms",
+        "correct": true,
+        "predicted_status": "not_publicly_verified",
+        "predicted_value": null,
+        "predicted_evidence": null,
+        "expected_status": "not_publicly_verified"
+      }
+    ]
+  }
+}

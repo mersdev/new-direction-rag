@@ -1,0 +1,19 @@
+{
+  "name": "new-direction-rag",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && node backend/make-seed.mjs --check",
+    "bench": "node evaluation/run.mjs",
+    "seed": "node backend/make-seed.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

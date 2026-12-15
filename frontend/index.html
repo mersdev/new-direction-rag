@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cited answers over a small public Malaysian procurement corpus.">
+<link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script><title>Tender Evidence Lab</title></head>
+<body><main>
+<header><p class="eyebrow">MALAYSIA PUBLIC DATA · RESEARCH DEMO</p><h1>Tender Evidence Lab</h1><p>Ask in English or Malay. See what the public documents support and where evidence is missing.</p></header>
+<form id="ask"><label for="question">Ask one question about one tender</label>
+<textarea id="question" name="question" required maxlength="400" rows="3">When did the project start for JKR/CKUB/23568/2026?</textarea>
+<label for="mode">Retrieval method</label><select id="mode"><option value="repaired">Repaired ontology</option><option value="static">Static flat ontology</option><option value="lexical">Lexical BM25</option><option value="hierarchical">Source-first lexical</option><option value="typed-reference">Hand-typed reference</option></select>
+<button id="submit">Find evidence</button></form>
+<div class="examples"><h2>Compare the answers</h2><ul><li>Tarikh tutup jual dokumen JKR/CKUB/23568/2026?</li><li>What was the advertised submission deadline for JKR/CKUB/23568/2026?</li><li>What was the verified final cost paid for JKR/CKUB/23568/2026?</li></ul></div>
+<section aria-live="polite" id="result" hidden><h2>Answer</h2><p id="answer"></p><p id="meta"></p><ul id="citations"></ul></section>
+<details id="schema"><summary>Inspect the ontology repair</summary><pre id="repair">Open to inspect the evidence-backed change.</pre></details>
+<footer><p>Research only. Public procurement notices are not complete contracts or final payment records.</p></footer>
+</main></body></html>

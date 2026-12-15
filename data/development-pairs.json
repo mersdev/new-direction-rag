@@ -1,0 +1,32 @@
+[
+  {
+    "tender": "JKR/CKUB/23568/2026",
+    "left": "sale_close",
+    "right": "bid_close"
+  },
+  {
+    "tender": "JKR/CKUB/23568/2026",
+    "left": "bid_close",
+    "right": "start_date"
+  },
+  {
+    "tender": "JKR/CKUB/23568/2026",
+    "left": "start_date",
+    "right": "finish_date"
+  },
+  {
+    "tender": "JKR/CKUB/23568/2026",
+    "left": "notice_date",
+    "right": "site_date"
+  },
+  {
+    "tender": "JKR/CKUB/23568/2026",
+    "left": "sale_open",
+    "right": "bid_close"
+  },
+  {
+    "tender": "JKR/CKUB/23568/2026",
+    "left": "bid_close_time",
+    "right": "sale_close"
+  }
+]

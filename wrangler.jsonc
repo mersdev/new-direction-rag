@@ -1,0 +1,8 @@
+{
+  "name": "new-direction-rag",
+  "main": "backend/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./frontend", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "vars": { "ENABLE_AI": "false" }
+  // Optional bindings documented in README. This default needs only Workers + Static Assets.
+}
