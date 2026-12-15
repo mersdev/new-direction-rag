@@ -2,6 +2,10 @@
 
 A Cloudflare-native, read-only research prototype that answers Malaysian public procurement questions in Malay or English with official citations. When a flat date field collapses distinct events, the agent proposes an evidence-backed ontology change and uses a separately reviewed schema. The local demo requires no AI, account, database, or paid service.
 
+## Master’s thesis project
+
+Start with the [research proposal and experiment protocol](docs/MASTER-PROPOSAL.md). The 50-question result is a development pilot, not thesis confirmation. Run `node evaluation/thesis-audit.mjs --pilot` for the reproducible pilot audit. Independent Malaysian confirmation data and comparisons are still outstanding.
+
 ## What's in the repository
 
 - [agent/](agent/): intent routing, corpus-grounded selection, abstention, and the counterexample-driven date-role repair.
